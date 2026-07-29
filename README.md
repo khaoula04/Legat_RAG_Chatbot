@@ -28,9 +28,8 @@ Source  : Article 77 & 79, GDPR — EUR-Lex
 
 ## Why This Project Matters
 
-Legal information is notoriously difficult to navigate. EU regulations run into hundreds of pages of dense legal language. This system makes EU law **accessible to anyone** — no legal background required.
+Legal information is notoriously difficult to navigate. EU regulations run into hundreds of pages of dense legal language. This system makes EU law **accessible to anyone** — no legal background required. built from scratch.
 
-This is exactly the kind of problem that AI tools like Harvey AI, Lexis+ AI, and CaseText are solving at enterprise scale. This project is a full end-to-end implementation of the same core architecture, built from scratch.
 
 ---
 
@@ -131,7 +130,7 @@ git clone https://github.com/your-username/legal-rag-eurlex.git
 cd legal-rag-eurlex
 
 # 2. Install dependencies
-pip install pymupdf chromadb sentence-transformers transformers gradio wikipedia-api
+pip install pymupdf chromadb sentence-transformers transformers gradio 
 
 # 3. Install Ollama and pull Phi-3
 # Download Ollama from https://ollama.com
