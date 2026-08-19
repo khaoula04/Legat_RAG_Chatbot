@@ -1,4 +1,4 @@
-**Legal RAG System — Notebook Version**
+**Legal RAG System : Notebook Version**
 ---
 
 Prototype of a legal question-answering system built with RAG, running entirely locally.
